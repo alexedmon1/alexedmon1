@@ -18,21 +18,21 @@ assistants without losing track of what's been done, or what it actually shows.
 
 Raw scans in, statistics out.
 
-| Tool | What it does |
-|---|---|
-| **[neurovrai](https://github.com/alexedmon1/neurovrai)** | A pipeline for human MRI, driven by one config file. Anatomical, diffusion, resting-state and arterial spin labelling, using FSL and ANTs. |
-| **[neurofaune](https://github.com/alexedmon1/neurofaune)** | The same for rats and mice, which turn out to need a surprising number of changes. |
-| **[neuroaider](https://github.com/alexedmon1/neuroaider)** | Builds the design matrices and contrasts for the statistics. |
-| **[brukerview](https://github.com/alexedmon1/brukerview)** | Opens Bruker ParaVision scans and NIfTI files without converting them first: a viewer, NIfTI export, an FSLeyes launcher and an ImageJ/Fiji macro. |
+| | Tool | What it does |
+|:---:|---|---|
+| <img src="assets/neurovrai.svg" height="26" alt=""> | **[neurovrai](https://github.com/alexedmon1/neurovrai)** | A pipeline for human MRI, driven by one config file. Anatomical, diffusion, resting-state and arterial spin labelling, using FSL and ANTs. |
+| <img src="assets/neurofaune.svg" height="26" alt=""> | **[neurofaune](https://github.com/alexedmon1/neurofaune)** | The same for rats and mice, which turn out to need a surprising number of changes. |
+| <img src="assets/neuroaider.svg" height="26" alt=""> | **[neuroaider](https://github.com/alexedmon1/neuroaider)** | Builds the design matrices and contrasts for the statistics. |
+| <img src="assets/brukerview.svg" height="26" alt=""> | **[brukerview](https://github.com/alexedmon1/brukerview)** | Opens Bruker ParaVision scans and NIfTI files without converting them first: a viewer, NIfTI export, an FSLeyes launcher and an ImageJ/Fiji macro. |
 
 ### ⚡ EEG Tools
 
 From recordings, to sources in the brain, to statistics.
 
-| Tool | What it does |
-|---|---|
-| **[source-localization](https://github.com/alexedmon1/source-localization)** | Finds where EEG signals come from in mouse models. You pick the head model and the inverse method. |
-| **[source-analytics](https://github.com/alexedmon1/source-analytics)** | Runs the statistics on those sources: power spectra, connectivity, networks. Python and R. |
+| | Tool | What it does |
+|:---:|---|---|
+| <img src="assets/source-localization.svg" height="26" alt=""> | **[source-localization](https://github.com/alexedmon1/source-localization)** | Finds where EEG signals come from in mouse models. You pick the head model and the inverse method. |
+| <img src="assets/source-analytics.svg" height="26" alt=""> | **[source-analytics](https://github.com/alexedmon1/source-analytics)** | Runs the statistics on those sources: power spectra, connectivity, networks. Python and R. |
 
 Both sets write their results in the same format. So every analysis in a study, MRI or EEG, can be read the
 same way. That's where Constellation comes in.
